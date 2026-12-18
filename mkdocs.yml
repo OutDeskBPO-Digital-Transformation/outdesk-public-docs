@@ -1,7 +1,5 @@
 site_name: OutdeskBPO Public Partner API Docs
 site_description: Public Partner API Standards and Specifications for OutdeskBPO
-docs_dir: .
-
 theme:
   name: material
   features:
@@ -9,13 +7,7 @@ theme:
     - search.suggest
     - content.code.copy
 
-exclude_docs: |
-  mkdocs.yml
-  .git/
-  .gitignore
-  site/
-
 nav:
-  - Home: README.md
+  - Home: index.md
   - API Standards: api-standards.md
   - API Specification Template: templates/api-specification-template.md

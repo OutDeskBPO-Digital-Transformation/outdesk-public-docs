@@ -8,8 +8,8 @@ Welcome to OutdeskBPO's public partner and API documentation repository.
 
 | Document | Purpose |
 | :--- | :--- |
-| [API Standards](api-standards.md) | Standard REST conventions, RFC 9457 error format, versioning, and auth guidelines |
-| [API Specification Template](templates/api-specification-template.md) | Standard OpenAPI/REST documentation template for partner-facing APIs |
+| [API Standards](docs/api-standards.md) | Standard REST conventions, RFC 9457 error format, versioning, and auth guidelines |
+| [API Specification Template](docs/templates/api-specification-template.md) | Standard OpenAPI/REST documentation template for partner-facing APIs |
 
 ## Security & Scope
 
