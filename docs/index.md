@@ -1,6 +1,6 @@
 # OutdeskBPO — Public Partner API Documentation
 
-Welcome to OutdeskBPO's public partner and API documentation repository.
+Welcome to OutdeskBPO's public partner and API documentation repository (supporting Global Platform `D05` Supplier/Partner & `X46` External Integration capabilities).
 
 > **Navigation:** Return to the [OutdeskBPO Enterprise Architecture Index](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-ea-index).
 
